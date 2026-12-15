@@ -10,7 +10,7 @@ int main(void)
 	printf("&i=%p\n", &i);
 	printf("s =%p\n", s);
 	printf("s2=%p\n", s2);
-	pprintf("Here!s[0]=%c\n", s[0]);
+	printf("Here!s[0]=%c\n", s[0]);
 	
 	return 0;
 }

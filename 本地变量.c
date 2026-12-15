@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-vido swap(int a, int b);
+void swap(int a, int b);
 
 int main()
 {
@@ -14,9 +14,8 @@ int main()
 	return 0;
 }
 
-vido swap(int x, int y)
+void swap(int x, int y)
 {
-	int swap;
 	int t = x;
 	x = y;
 	y = t;
