@@ -1,11 +1,11 @@
 #include <stdio.h>
 
-int demo2(void);   /* µÚ¶þ¶ÎÑÝÊ¾º¯Êý£¬ÏÈÉùÃ÷ */
+int demo2(void);   /* ç¬¬äºŒæ®µæ¼”ç¤ºå‡½æ•°ï¼Œå…ˆå£°æ˜Ž */
 
 int main(void)
 {
 	char ac[] = {0,1,2,3,4,5,6,7,8,9,};
-	char *p = ac;   //Ïàµ±ÓÚ£º char *p = &ac[0]; 
+	char *p = ac;   //ç›¸å½“äºŽï¼š char *p = &ac[0]; 
 	char *p1 = &ac[5]; 
 	printf("p   = %p\n", p);
 	printf("p+1 = %p\n", p+1);
@@ -23,7 +23,7 @@ int main(void)
 	printf("q1 = %p\n", q1); 
 	printf("q1-q = %d\n", q1-q);
 
-	demo2();   /* µ÷ÓÃµÚ¶þ¶ÎÑÝÊ¾ */
+	demo2();   /* è°ƒç”¨ç¬¬äºŒæ®µæ¼”ç¤º */
 
 	return 0;
  } 
@@ -31,7 +31,7 @@ int main(void)
 int demo2(void)
 {
 	char ac[] = {0,1,2,3,4,5,6,7,8,9,-1};
-	char *p = ac;   //Ïàµ±ÓÚ£º char *p = &ac[0];
+	char *p = ac;   //ç›¸å½“äºŽï¼š char *p = &ac[0];
 	int i;
 	for( i=0; i<sizeof(ac)/sizeof(ac[0]); i++) {
 		printf("%d\n", ac[i]);
