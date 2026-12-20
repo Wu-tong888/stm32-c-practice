@@ -44,3 +44,16 @@ foreach ($f in $files) { $o = gcc -Wall -Wextra $f -o ($f -replace '\.c$','.exe'
 | 宏参数没加括号 | 展开后运算优先级出错 | 每个参数都套括号，统一用 1u |
 | PATH 打错一个字 | gcc 不是内部或外部命令 | where.exe gcc 定位，修正环境变量 |
 | 一个文件两个 main | redefinition of main | 一个文件只留一个 main |
+
+---
+
+## 五、指针笔记
+
+W2 交付物 2：`docs/指针笔记.md`。
+
+| 图 | 内容 |
+|---|---|
+| 1 | `int a[5]` 与 `int *p = a` 的内存布局 |
+| 2 | `a` / `&a[0]` / `a+1` / `&a+1` 的步长（4 字节 vs 20 字节） |
+| 3 | `struct {char a; int b; char c;}` 偏移 0/4/8 + 填充 3 = 12 |
+| 4 | `union` 拆 `1.0f` = `00 00 80 3F` |
