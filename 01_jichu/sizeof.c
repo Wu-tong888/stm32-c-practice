@@ -2,12 +2,12 @@
 
 int main()
 {
-	printf("sizeof(char)=%ld\n", sizeof(char));   //1
-	printf("sizeof(short)=%ld\n", sizeof(short)); //2
-	printf("sizeof(int)=%ld\n", sizeof(int));     //4
-	printf("sizeof(long)=%ld\n", sizeof(long));   //4
-	printf("sizeof(float)=%ld\n", sizeof(float));  //4  
-	printf("sizeof(long long)=%ld\n", sizeof(long long)); //8
-	printf("sizeof(double)=%ld\n", sizeof(double));   //8            
+	printf("sizeof(char)=%lu\n", (unsigned long)sizeof(char));   //1
+	printf("sizeof(short)=%lu\n", (unsigned long)sizeof(short)); //2
+	printf("sizeof(int)=%lu\n", (unsigned long)sizeof(int));     //4
+	printf("sizeof(long)=%lu\n", (unsigned long)sizeof(long));   //4
+	printf("sizeof(float)=%lu\n", (unsigned long)sizeof(float));  //4  
+	printf("sizeof(long long)=%lu\n", (unsigned long)sizeof(long long)); //8
+	printf("sizeof(double)=%lu\n", (unsigned long)sizeof(double));   //8            
 	return 0;
 }

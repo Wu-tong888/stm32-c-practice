@@ -10,7 +10,7 @@ struct point* getStruct(struct point*);
 void output(struct point);
 void print(const struct point*);
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     struct point y = {0, 0};
 

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     unsigned int number = 0xAAAAAAAAu;
     unsigned mask = 1u<<31;

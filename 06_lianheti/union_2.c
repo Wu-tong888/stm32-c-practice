@@ -1,4 +1,6 @@
-//联合体 union与大小端
+/* W2 程序 09：union 拆 float 并判大小端 */
+/* 考点 16：union 共享内存 / 字节序；验收：输入 1.0 输出 bytes: 00 00 80 3F */
+/* 编译：gcc -Wall -Wextra -std=c99 union_2.c -o union_2 */
 #include <stdio.h>
 #include <stdint.h>
 

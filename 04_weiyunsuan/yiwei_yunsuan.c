@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     unsigned char c = 0xA5;
     printf(" c=%d\n", c);

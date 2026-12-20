@@ -7,7 +7,7 @@ struct date {
     int year;
 };
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     struct date today;
 

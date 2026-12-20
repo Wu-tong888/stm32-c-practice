@@ -18,7 +18,7 @@ void printRect(struct rectangle r)
         r.p1.x, r.p1.y, r.p2.x, r.p2.y);
 }
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     int i;
     struct rectangle rects[2] = {

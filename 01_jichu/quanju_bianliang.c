@@ -4,7 +4,7 @@ int f(void);
 
 int gAll = 12;
 
-int main(int argc, char const *argv[])
+int main(void)
 {
 	printf("in %s gAll=%d\n", __func__, gAll);
 	f();

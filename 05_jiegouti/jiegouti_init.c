@@ -7,7 +7,7 @@ struct date {
     int year;
 };
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     struct date today = {12,17,2026};
     struct date thismonth = {.month=12, .year=2026};

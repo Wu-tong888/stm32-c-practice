@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     unsigned char c = 0xAA;
-    printf(" c=%hhx\n", c);
-    printf("~c=%hhx\n", (char)~c);
-    printf("-c=%hhx\n", (char)-c);
+    printf(" c=%02x\n", (unsigned)c);
+    printf("~c=%02x\n", (unsigned)(unsigned char)~c);
+    printf("-c=%02x\n", (unsigned)(unsigned char)-c);
     return 0;
 }

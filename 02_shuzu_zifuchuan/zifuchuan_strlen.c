@@ -10,12 +10,12 @@
 //	return idx;
 //}
 
-int main(int argc, char const *argv[])
+int main(void)
 {
 	char line[] = "Hello";
 	//printf("strlen=%lu\n", mylen(line));
-	printf("strlen=%lu\n", strlen(line));
-	printf("sizeof=%lu\n", sizeof(line));
+	printf("strlen=%lu\n", (unsigned long)strlen(line));
+	printf("sizeof=%lu\n", (unsigned long)sizeof(line));
 	
 	return 0;
 }

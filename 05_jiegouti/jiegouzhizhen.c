@@ -7,13 +7,13 @@ struct date {
     int year;
 };
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     struct date today;
 
     today = (struct date){12,17,2026};
 
-    struct date day;
+    struct date day = {12, 18, 2026};
 
     struct date *pDate = &today;
 

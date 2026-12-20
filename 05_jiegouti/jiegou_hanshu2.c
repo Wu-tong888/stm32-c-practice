@@ -9,7 +9,7 @@ struct point {
 struct point getStruct(void);
 void output(struct point p);
 
-int main(int argc, char const *argv[])
+int main(void)
 {
     struct point y = {0, 0};
 
